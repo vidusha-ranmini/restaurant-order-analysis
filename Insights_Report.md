@@ -125,5 +125,5 @@ There are **137 records with a NULL `item_id`**. These records cannot be matched
 - Investigate missing item IDs to improve data completeness.
 - Build a Power BI dashboard to monitor revenue, order volume, category performance, and ordering times.
 
-## 11. Conclusion
+## 9. Conclusion
 The analysis shows different strengths across restaurant categories: Italian dishes lead in revenue, while Asian dishes lead in purchase volume. March was the strongest month in the period, and ordering activity was highest around lunchtime and early evening. Addressing missing item IDs and extending the analysis with cost, discount, and customer information would support more complete business decisions.
