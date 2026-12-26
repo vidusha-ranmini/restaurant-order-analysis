@@ -117,28 +117,7 @@ There are **137 records with a NULL `item_id`**. These records cannot be matched
 
 **Recommendation:** Consider testing group-order bundles or add-on suggestions, then measure whether average order value improves.
 
-## 8. Ordering Time Patterns
-
-The busiest hours by number of distinct orders were:
-
-| Hour | Number of orders |
-|---|---:|
-| 12 PM | 647 |
-| 5 PM | 623 |
-| 6 PM | 596 |
-| 1 PM | 595 |
-| 7 PM | 498 |
-
-**Insight:** Ordering activity was concentrated around lunchtime and early evening. The restaurant may use these periods to plan staffing, food preparation, and inventory levels.
-
-## 9. Data Quality and Limitations
-1. 137 order-detail records have a missing `item_id`; these cannot be assigned to a menu item or included in matched-item revenue.
-2. The analysis uses menu prices as recorded in the menu table. It does not include discounts, taxes, refunds, delivery fees, or changes in price over time.
-3. Revenue is therefore an analytical estimate based on matched item prices, not verified net sales or profit.
-4. The dataset covers only three months, so longer-term seasonal conclusions cannot be drawn.
-5. The data does not contain customer IDs, costs, or profit margins; customer retention and profitability cannot be evaluated.
-
-## 10. Overall Recommendations
+## 8. Overall Recommendations
 - Prioritise availability of high-demand dishes such as Hamburger and Edamame.
 - Protect the revenue contribution of Italian dishes.
 - Review low-demand dishes, especially Chicken Tacos, using customer feedback and product-level context.
@@ -148,6 +127,3 @@ The busiest hours by number of distinct orders were:
 
 ## 11. Conclusion
 The analysis shows different strengths across restaurant categories: Italian dishes lead in revenue, while Asian dishes lead in purchase volume. March was the strongest month in the period, and ordering activity was highest around lunchtime and early evening. Addressing missing item IDs and extending the analysis with cost, discount, and customer information would support more complete business decisions.
-
----
-**Prepared as a SQL portfolio project.** All numerical findings are calculated from the supplied restaurant database. Currency symbol `$` is used as represented by the dataset's price values.
