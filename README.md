@@ -37,14 +37,13 @@ The supplied data covers **1 January 2023 to 31 March 2023**. It contains 12,234
 - pgAdmin
 - SQL
 - Git and GitHub
-- Power BI (optional extension for dashboard development)
 
 ## Analysis Process
 1. Create the restaurant database and tables.
 2. Import the supplied SQL data.
 3. Explore the menu and order tables.
 4. Join order details to menu items using `order_details.item_id = menu_items.menu_item_id`.
-5. Analyse item popularity, category performance, order sizes, high-value orders, monthly revenue, and order times.
+5. Analyse item popularity, category performance, order sizes, high-value orders and monthly revenue.
 6. Check missing item IDs and exclude unmatched items from menu-based revenue calculations.
 7. Summarise findings and business recommendations in the insights report.
 
@@ -68,6 +67,8 @@ restaurant-order-analysis/
 ├── Insights_Report.md
 ├── data/
 │   └── create_restaurant_db.sql
+|   └── menu_items.csv
+|   └── order_details.csv
 └── sql/
     ├── menuItems.sql
     ├── orderDetails.sql
@@ -85,10 +86,3 @@ Adjust folder and file names to match the files you upload.
 6. Review the result sets and compare them with `Insights_Report.md`.
 
 **Note:** The supplied `create_restaurant_db.sql` script uses MySQL-style `USE` syntax. PostgreSQL does not support `USE`. Create/connect to the database in pgAdmin first, then remove the `DROP SCHEMA`, `CREATE SCHEMA`, and `USE` statements or adapt the script for PostgreSQL before running it. Also confirm that the schema and table names match your PostgreSQL setup.
-
-## Future Improvements
-- Build an interactive Power BI dashboard.
-- Add weekday and weekend comparisons.
-- Analyse peak ordering periods in more detail.
-- Investigate missing item IDs and document a data-cleaning approach.
-- Add product/category contribution percentages and month-over-month comparisons.
